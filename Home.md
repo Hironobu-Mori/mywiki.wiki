@@ -1,1 +1,2 @@
-Welcome to the mywiki wiki!
+# 概要
+言語別の仕様やツールの使い方を纏める
